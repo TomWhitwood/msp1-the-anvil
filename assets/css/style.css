@@ -203,6 +203,7 @@ main {
 
 #enquiry-form button:hover {
     background: #3a3a3a;
+    color: white;
 }
 
 #form-message {
