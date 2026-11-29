@@ -77,7 +77,8 @@ main {
     width: 100%;
     padding-top: 10px;
     padding-left: 15px;
-    background-color: rgba(89, 85, 74, 0.3); /* Semi-transparent background for better readability */
+    background-color: rgba(89, 85, 74, 0.3);
+    /* Semi-transparent background for better readability */
     display: flex;
     justify-content: center;
     align-items: center;
@@ -113,7 +114,8 @@ main {
     padding-top: 5%;
 }
 
-.testimonial-card { /* Override bootstrap to sharpen edges on cards */
+.testimonial-card {
+    /* Override bootstrap to sharpen edges on cards */
     --bs-card-border-radius: 0;
     --bs-card-inner-border-radius: 0;
 }
@@ -141,7 +143,7 @@ main {
 }
 
 .card-text {
-    color:black;
+    color: black;
 }
 
 .membership-card {
@@ -293,11 +295,11 @@ main {
 
 #memberships-button {
     margin-top: 1rem;
-    margin-bottom: 1rem; 
+    margin-bottom: 1rem;
 }
 
 #contactus-button {
-     margin-top: 1rem;
+    margin-top: 1rem;
     margin-bottom: 1rem;
 }
 
@@ -331,18 +333,20 @@ main {
         top: 78.5%;
         right: 2.5%;
     }
-/* Gallery */
-/* Added columns for larger mobile screens so images are not too large */   
+
+    /* Gallery */
+    /* Added columns for larger mobile screens so images are not too large */
     #photos {
         column-count: 2;
         column-gap: 0;
     }
 }
+
 /* Medium screens (768px and up) */
 /* Adjusted text size for medium screens */
 @media (min-width: 768px) {
     #cover-text h2 {
-        font-size: 3.75rem        
+        font-size: 3.75rem
     }
 
     #cover-text h3 {
@@ -351,24 +355,26 @@ main {
         right: 2.5%;
     }
 
-/* Gallery */
-/* Added columns for tablets so images are not too large */
+    /* Gallery */
+    /* Added columns for tablets so images are not too large */
     #photos {
         column-count: 3;
     }
 
-/* Map */
-.map-embed {
-    min-height: 380px;
+    /* Map */
+    .map-embed {
+        min-height: 380px;
+    }
 }
-}
+
 /* Large screens (992px and up) */
 /* Adjusted height only for large screens */
 @media (min-width: 992px) {
     #hero-image-1 {
         height: 960px;
     }
-/* Adjusted text size for large screens */
+
+    /* Adjusted text size for large screens */
     #cover-text h2 {
         font-size: 4.75rem;
     }
@@ -378,8 +384,8 @@ main {
         top: 80%;
     }
 
-/* Gallery */
-/* Added columns to large screens so images are not too large */
+    /* Gallery */
+    /* Added columns to large screens so images are not too large */
     #photos {
         column-count: 4;
     }
@@ -391,10 +397,12 @@ main {
     #hero-image-1 {
         height: 1282px;
     }
-/* Adjusted text size for extra-large screens */
+
+    /* Adjusted text size for extra-large screens */
     #cover-text h2 {
         font-size: 5.75rem;
     }
+
     #cover-text h3 {
         font-size: 4rem;
     }
